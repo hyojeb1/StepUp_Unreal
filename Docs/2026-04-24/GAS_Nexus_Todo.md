@@ -31,6 +31,7 @@
 - [ ] `DA_Player_DefaultAbilitySet`의 입력 태그를 canonical 이름으로 교체
 현재 확인된 혼선:
 - `Input.Ability.Dash`
+
 - `Input.Ability.Q`
 - `Input.Ability.E`
 완료 기준: AbilitySet이 `Input.Ability.Dash / EnergyBolt / HealingBolt`만 사용한다.
